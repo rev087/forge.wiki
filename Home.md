@@ -1,1 +1,2 @@
-Welcome to the forge wiki!
+- [[Project Goals]]
+- [[Architecture]]
