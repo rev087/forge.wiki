@@ -26,3 +26,4 @@
 ## General References
 
 - [Houdini Surface Operators infografic](https://houdinilearning.wordpress.com/2013/11/29/houdini-sop-tools/)
+- [Houdini SOP nodes reference](http://www.sidefx.com/docs/houdini14.0/nodes/sop/)
