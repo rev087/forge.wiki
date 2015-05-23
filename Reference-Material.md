@@ -7,8 +7,12 @@
   - [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
 - [ProceduralToolkit](https://github.com/Syomus/ProceduralToolkit) by Syomus
   - See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives
-- Vatti clipping algorithm (2d)
-  - [Wikipedia](http://en.wikipedia.org/wiki/Vatti_clipping_algorithm)
+
+## Primitives
+
+- Thinkercad (Autodesk) Platonic Solid Generation
+  - [Part 1](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+1.html)
+  - [Part 2](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+2.html)
 
 # UV mapping
 
@@ -17,7 +21,3 @@
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
-
-# 3D Applications
-
-- [Tinkercad](https://www.tinkercad.com/)
