@@ -17,6 +17,9 @@
 
 # UV mapping
 
+## Projection
+
+- [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
 ## Packing
 
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
