@@ -5,7 +5,8 @@
   - [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php)
   - [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php)
   - [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
-
+- [ProceduralToolkit by Syomus](https://github.com/Syomus/ProceduralToolkit)
+  - See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives
 # UV mapping
 
 ## Packing
