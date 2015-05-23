@@ -1,0 +1,15 @@
+# Procedural mesh generation
+
+- Gamasutra: Modelling by numbers
+  - [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php)
+  - [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php)
+  - [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php)
+  - [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
+
+# UV mapping
+
+## Packing
+
+- [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
+- [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
+- [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
