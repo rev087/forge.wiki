@@ -17,3 +17,7 @@
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
+
+# 3D Applications
+
+- [Tinkercad](https://www.tinkercad.com/)
