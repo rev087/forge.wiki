@@ -22,6 +22,8 @@
 - [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
 
 ## Unfolding
+
+- [Stack Exchange: Given Seams, how do I unfold a mesh](http://gamedev.stackexchange.com/questions/87433/given-seams-how-do-i-unfold-a-mesh)
 - [Force-directed graph](http://en.wikipedia.org/wiki/Force-directed_graph_drawing)
 - [Least Squares Conformal Mapping](http://www.loria.fr/~petitjea/papers/siggraph02.pdf)
 
