@@ -20,6 +20,11 @@
 ## Projection
 
 - [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
+
+## Unfolding
+- [Force-directed graph](http://en.wikipedia.org/wiki/Force-directed_graph_drawing)
+- [Least Squares Conformal Mapping](http://www.loria.fr/~petitjea/papers/siggraph02.pdf)
+
 ## Packing
 
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
