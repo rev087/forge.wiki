@@ -1,11 +1,10 @@
 __Forge__ aims to be general purpose procedural generation tool and library for Unity 3D. What follows is a list of desirable features that might be implemented in the future:
 
-- Visual node-based modeling
-- Programmatic API
 - Generation of parameterised assets
-- Editor and runtime support for parameter tweaking and full API generation
+- Visual node-based modeling
+- Editor and runtime support for parameter tweaking
+- Full scripting API support as alternative to the visual editor
 - UV map viewer
-- Multiple UV projection algorithms that can be used together for the different parts of an asset
-- UV projections, unwrapping and packing
+- UV projections, unwrapping and packing (projections and unwraps can be used on specific parts of the model)
 - Procedural animations (generates AnimationClip)
 - Lua scripting (for simple calculations on parameters)
