@@ -6,4 +6,6 @@ __Forge__ aims to be general purpose procedural generation tool and library for 
 - Editor and runtime support for parameter tweaking and full API generation
 - UV map viewer
 - Multiple UV projection algorithms that can be used together for the different parts of an asset
-- UV packing
+- UV projections, unwrapping and packing
+- Procedural animations (generates AnimationClip)
+- Lua scripting (for simple calculations on parameters)
