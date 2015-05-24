@@ -27,7 +27,7 @@
 - [Force-directed graph](http://en.wikipedia.org/wiki/Force-directed_graph_drawing)
   - [Example using D3](http://bl.ocks.org/mbostock/4062045) by mbostock
 - [Least Squares Conformal Mapping](http://www.loria.fr/~petitjea/papers/siggraph02.pdf)
-
+- [ABF++: Fast and Robust Angle Based Flattening](https://hal.inria.fr/inria-00105689/document)
 ## Packing
 
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
