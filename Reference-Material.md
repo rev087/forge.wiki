@@ -1,19 +1,12 @@
 ## Procedural mesh generation
 
-- Gamasutra: Modelling by numbers
-  - [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php)
-  - [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php)
-  - [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php)
-  - [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
-- [ProceduralToolkit](https://github.com/Syomus/ProceduralToolkit) by Syomus
-  - See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives
+- Gamasutra: Modelling by numbers [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php), [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php), [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php), [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
+- [ProceduralToolkit](https://github.com/Syomus/ProceduralToolkit) by Syomus (See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives)
 
 ### Primitives
 
 - [Creating an icosphere mesh in code](http://blog.andreaskahler.com/2009/06/creating-icosphere-mesh-in-code.html)
-- Thinkercad (Autodesk) Platonic Solid Generation
-  - [Part 1](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+1.html)
-  - [Part 2](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+2.html)
+- Thinkercad (Autodesk) Platonic Solid Generation [Part 1](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+1.html), [Part 2](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+2.html)
 
 ### Triangulation
 
