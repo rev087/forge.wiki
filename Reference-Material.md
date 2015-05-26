@@ -28,6 +28,7 @@
 ## Other Operations
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
+
 ----
 
 # UV mapping
