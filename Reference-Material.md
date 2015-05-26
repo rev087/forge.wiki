@@ -23,6 +23,9 @@
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 
+### Noise
+
+- [Creating Tileable Noise Maps](http://ronvalstar.nl/creating-tileable-noise-maps/)
 
 ## UV mapping
 
@@ -43,7 +46,6 @@
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
-
 
 ## General References
 
