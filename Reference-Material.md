@@ -15,6 +15,14 @@
   - [Part 1](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+1.html)
   - [Part 2](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+2.html)
 
+## Boolean Operations
+
+- [Simple and Robust Boolean Operations for Triangulated Surfaces](http://arxiv.org/pdf/1308.4434.pdf)
+- [A Fast Triangle-Triangle Intersection Test](http://web.stanford.edu/class/cs277/resources/papers/Moller1997b.pdf)
+- [Constructive Solid-Geometry Methods](http://groups.csail.mit.edu/graphics/classes/6.837/F98/talecture/)
+
+----
+
 # UV mapping
 
 ## Projection
@@ -28,13 +36,16 @@
   - [Example using D3](http://bl.ocks.org/mbostock/4062045) by mbostock
 - [Least Squares Conformal Mapping](http://www.loria.fr/~petitjea/papers/siggraph02.pdf)
 - [ABF++: Fast and Robust Angle Based Flattening](https://hal.inria.fr/inria-00105689/document)
+
 ## Packing
 
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
 
-## General References
+----
+
+# General References
 
 - [Houdini Surface Operators infografic](https://houdinilearning.wordpress.com/2013/11/29/houdini-sop-tools/)
 - [Houdini 14.0 SOP nodes reference](http://www.sidefx.com/docs/houdini14.0/nodes/sop/)
