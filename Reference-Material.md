@@ -1,4 +1,4 @@
-# Procedural mesh generation
+## Procedural mesh generation
 
 - Gamasutra: Modelling by numbers
   - [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php)
@@ -8,37 +8,36 @@
 - [ProceduralToolkit](https://github.com/Syomus/ProceduralToolkit) by Syomus
   - See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives
 
-## Primitives
+### Primitives
 
 - [Creating an icosphere mesh in code](http://blog.andreaskahler.com/2009/06/creating-icosphere-mesh-in-code.html)
 - Thinkercad (Autodesk) Platonic Solid Generation
   - [Part 1](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+1.html)
   - [Part 2](https://api.tinkercad.com/libraries/1vxKXGNaLtr/0/docs/topic/Platonic+Solid+Generator+-+Part+2.html)
 
-## Triangulation
+### Triangulation
 
 - [Triangulation by Ear Clipping](http://www.geometrictools.com/Documentation/TriangulationByEarClipping.pdf)
 - [An algorithm for triangulating multiple 3D polygons](http://www.cs.wustl.edu/~taoju/research/triangulate_final.pdf) - supports triangulation of non-coplanar polygons
 
-## Boolean Operations
+### Boolean Operations
 
 - [Simple and Robust Boolean Operations for Triangulated Surfaces](http://arxiv.org/pdf/1308.4434.pdf)
 - [A Fast Triangle-Triangle Intersection Test](http://web.stanford.edu/class/cs277/resources/papers/Moller1997b.pdf)
 - [Constructive Solid-Geometry Methods](http://groups.csail.mit.edu/graphics/classes/6.837/F98/talecture/)
 
-## Other Operations
+### Other Operations
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 
-----
 
-# UV mapping
+## UV mapping
 
-## Projection
+### Projection
 
 - [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
 
-## Unfolding
+### Unfolding
 
 - [Stack Exchange: Given Seams, how do I unfold a mesh](http://gamedev.stackexchange.com/questions/87433/given-seams-how-do-i-unfold-a-mesh)
 - [Force-directed graph](http://en.wikipedia.org/wiki/Force-directed_graph_drawing)
@@ -46,15 +45,14 @@
 - [Least Squares Conformal Mapping](http://www.loria.fr/~petitjea/papers/siggraph02.pdf)
 - [ABF++: Fast and Robust Angle Based Flattening](https://hal.inria.fr/inria-00105689/document)
 
-## Packing
+### Packing
 
 - [Packing Rectangles](http://stackoverflow.com/questions/1213394/algorithm-needed-for-packing-rectangles-in-a-fairly-optimal-way)
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
 
-----
 
-# General References
+## General References
 
 - [Geometric Tools Documentation](http://www.geometrictools.com/Documentation/Documentation.html) - multiple relevant articles in PDF format
 - [Houdini Surface Operators infografic](https://houdinilearning.wordpress.com/2013/11/29/houdini-sop-tools/)
