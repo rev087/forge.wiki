@@ -25,6 +25,9 @@
 - [A Fast Triangle-Triangle Intersection Test](http://web.stanford.edu/class/cs277/resources/papers/Moller1997b.pdf)
 - [Constructive Solid-Geometry Methods](http://groups.csail.mit.edu/graphics/classes/6.837/F98/talecture/)
 
+## Other Operations
+
+- [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 ----
 
 # UV mapping
@@ -51,5 +54,6 @@
 
 # General References
 
+- [Geometric Tools Documentation](http://www.geometrictools.com/Documentation/Documentation.html) Multiple relevant articles in PDF format
 - [Houdini Surface Operators infografic](https://houdinilearning.wordpress.com/2013/11/29/houdini-sop-tools/)
 - [Houdini 14.0 SOP nodes reference](http://www.sidefx.com/docs/houdini14.0/nodes/sop/)
