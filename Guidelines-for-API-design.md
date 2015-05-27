@@ -1,5 +1,3 @@
 - `Output()` operations must be idempotent: regardless of how many times it is executed, the initial result must not change if no parameters have changed since.
 
-- Filters with one input and one output should implement the convenience `public static Geometry Process(Geometry geometry)` method that receive the input as the argument and returns the output, using default parameters (if applicable).
-
-- 2D primitives such as `Square` and `Circle` should provide a `public boolean Filled` parameter that defaults to false. This makes more sense given their names, while still maintaining the ability to create filled primitives without additional operations.
+- 2D geometries should be constructed in the XZ plane, with the face and vertex normals pointing upwards along the Y axis. Looking from above, the vertices should be indexed in counter-clockwise order (for the intuition from the arrangement in a protractor) and the triangle faces in the opposite, clockwise order (so the face normals point upwards).
