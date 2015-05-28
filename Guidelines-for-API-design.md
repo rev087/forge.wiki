@@ -1,3 +1,3 @@
 - `Output()` operations must be idempotent: regardless of how many times it is executed, the initial result must not change if no parameters have changed since.
 
-- 2D geometries should be constructed in the XZ plane, with the face and vertex normals pointing upwards along the Y axis. Looking from above, the vertices should be indexed in counter-clockwise order (for the intuition from the arrangement in a protractor) and the triangle faces in the opposite, clockwise order (so the face normals point upwards).
+- 2D geometries should be constructed in the XZ plane, with the face and vertex normals pointing upwards along the Y axis. Looking from above, the vertices should be indexed in clockwise order starting at the positive X axis. Likewise, the triangle faces should constructed in clockwise order so the face normals point upwards.
