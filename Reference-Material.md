@@ -48,6 +48,10 @@
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
 
+## Useful algorithms
+
+- [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
+
 ## General References
 
 - [Geometric Tools Documentation](http://www.geometrictools.com/Documentation/Documentation.html) - multiple relevant articles in PDF format
