@@ -31,6 +31,13 @@
 
 - [Creating Tileable Noise Maps](http://ronvalstar.nl/creating-tileable-noise-maps/)
 
+## Interop
+
+### File Formats
+
+- [Wavefront .obj file](http://en.wikipedia.org/wiki/Wavefront_.obj_file#Vertex_Normal_Indices_Without_Texture_Coordinate_Indices)
+- [COLLADA](http://en.wikipedia.org/wiki/COLLADA)
+
 ## UV mapping
 
 ### Projection
