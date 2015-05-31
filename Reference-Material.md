@@ -19,6 +19,10 @@
 - [A Fast Triangle-Triangle Intersection Test](http://web.stanford.edu/class/cs277/resources/papers/Moller1997b.pdf)
 - [Constructive Solid-Geometry Methods](http://groups.csail.mit.edu/graphics/classes/6.837/F98/talecture/)
 
+### Non-triangular mesh modeling
+
+- [modeling with distance functions](http://iquilezles.org/www/articles/distfunctions/distfunctions.htm)
+
 ### Other Operations
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
