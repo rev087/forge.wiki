@@ -60,6 +60,10 @@
 - [Texture Packing Algorithm](http://gamedev.stackexchange.com/questions/2829/texture-packing-algorithm)
 - [Bottom-Left Bin-Packing Heuristic: An Efficient Implementation](https://www.cs.princeton.edu/~chazelle/pubs/blbinpacking.pdf)
 
+### Tangents
+
+- [Computing Tangent Space Basis Vectors for an Arbitrary Mesh (Lengyel’s Method)](http://www.terathon.com/code/tangent.html)
+
 ## Useful algorithms
 
 - [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
