@@ -65,6 +65,10 @@
 
 - [Computing Tangent Space Basis Vectors for an Arbitrary Mesh (Lengyel’s Method)](http://www.terathon.com/code/tangent.html)
 
+### Tile Variation
+
+- [Wang Tiles](http://procworld.blogspot.com.br/2013/01/introduction-to-wang-tiles.html)
+
 ## Useful algorithms
 
 - [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
