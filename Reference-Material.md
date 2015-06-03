@@ -69,6 +69,12 @@
 
 - [Wang Tiles](http://procworld.blogspot.com.br/2013/01/introduction-to-wang-tiles.html)
 
+## Texture baking
+
+- [Curvature map](http://wiki.polycount.com/wiki/Curvature_map)
+- Color ID Map
+- Normal map for low LoD
+
 ## Useful algorithms
 
 - [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
