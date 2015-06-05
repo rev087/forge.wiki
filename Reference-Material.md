@@ -75,6 +75,10 @@
 - Color ID Map
 - Normal map for low LoD
 
+## Procedural textures
+
+- [Sobel operator](http://en.wikipedia.org/wiki/Sobel_operator) (edge detection, useful for notmal maps)
+
 ## Useful algorithms
 
 - [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
