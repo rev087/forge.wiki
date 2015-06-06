@@ -79,6 +79,10 @@
 
 - [Sobel operator](http://en.wikipedia.org/wiki/Sobel_operator) (edge detection, useful for notmal maps)
 
+## UI
+
+- [A Rasterizing Algorithm for Drawing Curves](http://members.chello.at/~easyfilter/Bresenham.pdf)
+
 ## Useful algorithms
 
 - [Point in Triangle Test](http://www.blackpawn.com/texts/pointinpoly/)
