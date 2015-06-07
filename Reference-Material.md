@@ -31,6 +31,9 @@
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 
+### Scattering and distribution
+- [Poisson distribution](http://en.wikipedia.org/wiki/Poisson_distribution)
+
 ### Noise
 
 - [Creating Tileable Noise Maps](http://ronvalstar.nl/creating-tileable-noise-maps/)
