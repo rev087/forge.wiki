@@ -15,6 +15,7 @@
 
 - [Triangulation by Ear Clipping](http://www.geometrictools.com/Documentation/TriangulationByEarClipping.pdf)
 - [An algorithm for triangulating multiple 3D polygons](http://www.cs.wustl.edu/~taoju/research/triangulate_final.pdf) - supports triangulation of non-coplanar polygons
+- [Delaunay triangulation](http://en.wikipedia.org/wiki/Delaunay_triangulation)
 
 ### Boolean Operations
 
