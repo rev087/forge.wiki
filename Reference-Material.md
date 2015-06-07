@@ -32,7 +32,16 @@
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 
 ### Scattering and distribution
+
 - [Poisson distribution](http://en.wikipedia.org/wiki/Poisson_distribution)
+
+### Graphs
+
+- [Urquhart graph](http://en.wikipedia.org/wiki/Urquhart_graph)
+
+### Dungeons, mazes
+
+- [Rooms and Mazes: A Procedural Dungeon Generator](http://journal.stuffwithstuff.com/2014/12/21/rooms-and-mazes/)
 
 ### Noise
 
