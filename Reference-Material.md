@@ -34,6 +34,7 @@
 ### Scattering and distribution
 
 - [Poisson distribution](http://en.wikipedia.org/wiki/Poisson_distribution)
+- [Fast Poisson Disk Sampling in Arbitrary Dimensions](http://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf)
 
 ### Graphs
 
