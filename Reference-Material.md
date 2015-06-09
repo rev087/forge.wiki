@@ -92,6 +92,7 @@
 ## Procedural textures
 
 - [Sobel operator](http://en.wikipedia.org/wiki/Sobel_operator) (edge detection, useful for notmal maps)
+- [Intro to Procedural Textures](http://www.upvector.com/?section=Tutorials&subsection=Intro%20to%20Procedural%20Textures)
 
 ## UI
 
