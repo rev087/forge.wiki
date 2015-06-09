@@ -95,6 +95,10 @@
 - [Sobel operator](http://en.wikipedia.org/wiki/Sobel_operator) (edge detection, useful for notmal maps)
 - [Intro to Procedural Textures](http://www.upvector.com/?section=Tutorials&subsection=Intro%20to%20Procedural%20Textures)
 
+### Particle-based algorithms
+
+- [Diffusion-limited aggregation](https://www.jasondavies.com/dla/)
+
 ## UI
 
 - [A Rasterizing Algorithm for Drawing Curves](http://members.chello.at/~easyfilter/Bresenham.pdf)
