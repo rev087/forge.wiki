@@ -55,6 +55,10 @@
 - [Wavefront .obj file](http://en.wikipedia.org/wiki/Wavefront_.obj_file#Vertex_Normal_Indices_Without_Texture_Coordinate_Indices)
 - [COLLADA](http://en.wikipedia.org/wiki/COLLADA)
 
+## Editor UX
+
+- [Curves and Splines](http://catlikecoding.com/unity/tutorials/curves-and-splines/)
+
 ## UV mapping
 
 ### Projection
