@@ -40,9 +40,10 @@
 
 - [Urquhart graph](http://en.wikipedia.org/wiki/Urquhart_graph)
 
-### Dungeons, mazes
+### Specific constructs
 
 - [Rooms and Mazes: A Procedural Dungeon Generator](http://journal.stuffwithstuff.com/2014/12/21/rooms-and-mazes/)
+- [Real-Time Planet Rendering](http://www.mutantstargoat.com/bekos/files/doc/gbekiaris.thesis.msc.pdf)
 
 ### Noise
 
