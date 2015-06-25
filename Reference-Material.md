@@ -45,6 +45,7 @@
 - [Rooms and Mazes: A Procedural Dungeon Generator](http://journal.stuffwithstuff.com/2014/12/21/rooms-and-mazes/)
 - [Real-Time Planet Rendering](http://www.mutantstargoat.com/bekos/files/doc/gbekiaris.thesis.msc.pdf)
 - [Procedural Generation of 3D Caves for Games on the GPU](http://julian.togelius.com/Mark2015Procedural.pdf)
+- [A Survey of Procedural Techniques for City Generation](http://gamesitb.com/SurveyProcedural.pdf)
 
 ### Noise
 
