@@ -119,3 +119,7 @@
 - [Geometric Tools Documentation](http://www.geometrictools.com/Documentation/Documentation.html) - multiple relevant articles in PDF format
 - [Houdini Surface Operators infografic](https://houdinilearning.wordpress.com/2013/11/29/houdini-sop-tools/)
 - [Houdini 14.0 SOP nodes reference](http://www.sidefx.com/docs/houdini14.0/nodes/sop/)
+
+## Marketing
+
+- [The ultimate guide to designing landing pages that convert](https://medium.com/@WebdesignerDepot/the-ultimate-guide-to-designing-landing-pages-that-convert-66c740dbadee)
