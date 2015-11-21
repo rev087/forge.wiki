@@ -47,6 +47,7 @@
 - [Real-Time Planet Rendering](http://www.mutantstargoat.com/bekos/files/doc/gbekiaris.thesis.msc.pdf)
 - [Procedural Generation of 3D Caves for Games on the GPU](http://julian.togelius.com/Mark2015Procedural.pdf)
 - [A Survey of Procedural Techniques for City Generation](http://gamesitb.com/SurveyProcedural.pdf)
+- [Generation, Rendering and Animation of Polygon Tree Models ](http://www.diva-portal.org/smash/get/diva2:353699/FULLTEXT02.pdf)
 
 ### Noise
 
