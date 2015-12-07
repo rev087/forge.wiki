@@ -70,10 +70,10 @@
 
 - [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
 - [Automatically generating UV coordinates algorithms](http://stackoverflow.com/questions/18578943/automatically-generating-uv-coordinates-algorithms)
-
-### Unfolding
 - [Cylindrical coordinate system](https://en.wikipedia.org/wiki/Cylindrical_coordinate_system)
 - [Spherical coordinate system](https://en.wikipedia.org/wiki/Spherical_coordinate_system)
+
+### Unfolding
 
 - [Stack Exchange: Given Seams, how do I unfold a mesh](http://gamedev.stackexchange.com/questions/87433/given-seams-how-do-i-unfold-a-mesh)
 - [Force-directed graph](http://en.wikipedia.org/wiki/Force-directed_graph_drawing)
