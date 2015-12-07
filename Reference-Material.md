@@ -69,7 +69,7 @@
 ### Projection
 
 - [Types of Texture Projection (Softimage)](http://softimage.wiki.softimage.com/xsidocs/tex_basicproc_TypesofTextureProjection.htm)
-
+- [Automatically generating UV coordinates algorithms](http://stackoverflow.com/questions/18578943/automatically-generating-uv-coordinates-algorithms)
 ### Unfolding
 
 - [Stack Exchange: Given Seams, how do I unfold a mesh](http://gamedev.stackexchange.com/questions/87433/given-seams-how-do-i-unfold-a-mesh)
