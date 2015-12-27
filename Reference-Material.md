@@ -31,6 +31,7 @@
 
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 - [Catmull-Clark subdivision surface](https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface)
+- [Straight Skeleton](https://en.wikipedia.org/wiki/Straight_skeleton)
 
 ### Scattering and distribution
 
