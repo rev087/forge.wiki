@@ -1,7 +1,11 @@
 ## Procedural mesh generation
 
 - [Procedural Modeling](https://www.cs.princeton.edu/courses/archive/spring03/cs426/lectures/16-procedural.pdf)
-- Gamasutra: Modelling by numbers [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php), [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php), [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php), [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
+- Gamasutra: Modelling by numbers
+    - [Part One A: The plane](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199457/Modelling_by_numbers_Part_One_A.php)
+    - [Part One B: Making planes interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130903/199473/Modelling_by_numbers_Part_One_B.php)
+    - [Part Two A: The cylinder](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199626/Modelling_by_numbers_Part_Two_A.php)
+    - [Part Two B: Making cylinders interesting](http://gamasutra.com/blogs/JayelindaSuridge/20130905/199627/Modelling_by_numbers_Part_Two_B.php)
 - [ProceduralToolkit](https://github.com/Syomus/ProceduralToolkit) by Syomus (See [MeshE.cs](https://github.com/Syomus/ProceduralToolkit/blob/master/MeshE.cs) for implementations of various primitives)
 
 ### Primitives
@@ -32,6 +36,7 @@
 - [Clipping a Mesh Against a Plane](http://www.geometrictools.com/Documentation/ClipMesh.pdf)
 - [Catmull-Clark subdivision surface](https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface)
 - [Straight Skeleton](https://en.wikipedia.org/wiki/Straight_skeleton)
+- [Creating an Octahedron Sphere in Unity](http://www.binpress.com/tutorial/creating-an-octahedron-sphere/162)
 
 ### Scattering and distribution
 
