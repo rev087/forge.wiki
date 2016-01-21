@@ -122,6 +122,7 @@
 ## UI
 
 - [A Rasterizing Algorithm for Drawing Curves](http://members.chello.at/~easyfilter/Bresenham.pdf)
+- [Unity Editor GUI Primer](http://answers.unity3d.com/questions/360901/editor-timeline-create-his-personnal-gui-timeline-.html#answer-360910)
 
 ## Useful algorithms
 
