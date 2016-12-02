@@ -72,6 +72,8 @@
 ## Editor UX
 
 - [Curves and Splines](http://catlikecoding.com/unity/tutorials/curves-and-splines/)
+- http://www.cs.cmu.edu/~jkh/462_s07/08_curves_splines_part2.pdf
+- http://run.usc.edu/cs480-s13/lec08-splines/08-splines.pdf
 
 ## UV mapping
 
